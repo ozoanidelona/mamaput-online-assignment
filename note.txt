@@ -1,0 +1,318 @@
+Assignment 1: Landing Page For mamaputonline
+
+LLM used : ChatGpt
+
+Multiple Prompts Used.
+
+Prompt 1: INTRODUCTORY PROMPT
+Good day chat Gpt, 
+I just opened a restaurant and I need to build an online portal where my customers can order food and book my catering services.
+Help me develop a landing page for this restaurant. The name of this restaurant is Mamaput online.
+This restaurant caters to the average hungry Nigerian and it has variety of dishes and also good outdoor and indoor catering services.
+I want you to build me a landing page for this restaurant first starting with the menu section
+For this landing page I would like you to use clear html and tailwind css codes. 
+Let the menu section be sticky
+Kindly put comments in your code to enable my team members  to interpret and understand the code.
+Ensure to follow through with the specifics.
+
+
+Prompt 2 : FOR THE MENU SECTION
+It should have a Mamaput online logo at the top left corner
+The menu bar should have a mix of dark red and blue colors. 
+It should have subtitles like products, services, and contact us displayed.
+A search window should be at the very top right hand corner.
+Provide only codes for the menu section for now.
+
+
+Prompt 3: FOR THE HERO SECTION
+The hero section should be below the menu section and there should be a call to action button saying “Order now”
+The hero section should occupy atleast 30% of the length of the page and 100% of the breathe of the page.
+The hero section should be vertically partitioned into two ; one side should display a picture of a delicious Nigerian dish with the right aspect ratio and the right pixelization.
+The otherside should have these words boldly written “MamaPut online ; The taste is in the difference, the difference is in the taste”
+Provide only codes for the hero section for now.
+
+
+Prompt 4 : FOR THE MAIN SECTION; THE PRODUCT SECTION
+The main section should have a side panel on the left side of the main section with food items listed  there and this connects users to the product card on the main section, it should take them to the 4 rows i.e the soup row, rice dishes, native dishes and Extras.
+There should be 4 rows and 4 columns. This should be at the right side of the panel. 
+Each row should have 4 product cards. 
+The product cards should identify the products i.e the dishes, boldy and also the quantity and the prices in naira. 
+The products are dishes sold in the restaurant;
+Soups should be in a row (Egusi, Edikaikong, ogbono, Nsala)
+Rice dishes should be on another row (Jollof rice, coconut rice, fried rice, Native rice)
+Native dishes on the next row (Abacha, ukwa, porridge yam, Nkwobi)
+The last row should have other varieties of dishes (Barbeque fish, peppered snail, Grilled chicken, Fried plantain)
+These product cards should have images of these dishes respectively
+Provide only codes for the product section for now.
+
+
+Prompt 5: FOR THE SERVICES SECTION
+The services section should come right after the product section.
+It should include other services that we offer. Like outdoor catering, indoor/house catering, customizable food trays.
+The services should also come with images, in two rows. 
+This section should have good blend of colours with the menu section
+Provide only codes for the services section for now.
+
+Prompt 6: FOR THE CUSTOMER SERVICE SECTION
+This section helps our clients keep in contact with us and also easily access our services. 
+This section should have 4 service cards, 
+The first one 
+1. Call Us
+Phone number 
+Available hours 
+Example:	
+Need immediate help? Call us at +234 xxx xxx xxxx.
+2. Live Chat / WhatsApp
+Nigerian restaurants/ customers will relate better with WhatsApp..
+Example:	
+Chat with us on WhatsApp for quick orders and inquiries.
+It should also have a button.
+3. Order Tracking
+This would also help the customer feel involved in the delivery process.
+Example:
+Want to know where your food is? Track your order or contact our dispatch team.
+The last card 4. Frequently Asked Questions (FAQ)
+This helps answer some questions the customer might have. 
+Example:
+How long does delivery take? 
+Can I schedule orders? 
+Do you cater for events? 
+What payment methods do you accept?
+Then lastly it should have a closing message that is reassuring.
+Provide only codes for the customer service section for now. 
+
+
+
+Prompt 7: FOR THE CONTACT SECTION
+The contact section should come after the services section
+The contact section should have a sub heading stating ‘How to get in touch’
+There should also be a little paragraph stating how easily accessible and responsive we are, also how we care about our customers feedback.
+The address, the email, phone number, and social media icon should be on one part.
+The contact form should be on the other part, for name and address, feedback and also a call to action button to order online
+Provide only codes for the contact section for now.
+
+
+Prompt 8: FOR THE FOOTER SECTION
+The footer section would have mamaput online and the copyright at the left handside
+Let the footer have the social media links(facebook, instagram, X, WhatsApp and tiktok) embedded in icons.
+Lastly let the contact info be at the right handside.
+
+
+SECOND PART;
+DEWEY CLASSIFICATION DOCUMENTATION
+1.1 NAVIGATION BAR
+
+1.1.1 Navigation Layout
+1.1.2 Navigation Container
+1.1.3 Brand Logo
+1.1.4 Brand Name
+1.1.5 Primary Navigation Menu
+1.1.5.1 Products Link
+1.1.5.2 Services Link
+1.1.5.3 Contact Us Link
+1.1.6 Search Bar
+1.1.6.1 Search Button
+1.1.6.2 Search Icon
+1.1.7 Sticky Navigation
+
+1.2 HERO SECTION
+
+1.2.1 Hero Layout
+1.2.2 Hero Container
+1.2.3 Hero Content
+1.2.3.1 Hero Heading
+1.2.3.2 Hero Tagline
+1.2.3.3 Hero Description
+1.2.3.4 Call-to-Action Button
+1.2.4 Hero Image
+1.2.4.1 Featured Food Image
+1.2.5 Responsive Hero Layout
+
+1.3 PRODUCT CATALOGUE SECTION
+
+1.3.1 Product Catalogue Layout
+1.3.2 Product Catalogue Container
+
+1.3.3 Food Categories Sidebar
+1.3.3.1 Food Categories Heading
+1.3.3.2 Category Navigation
+1.3.3.2.1 Soups Link
+1.3.3.2.2 Rice Dishes Link
+1.3.3.2.3 Native Dishes Link
+1.3.3.2.4 Extras Link
+
+1.3.4 Product Display Area
+1.3.4.1 Soups Category
+1.3.4.1.1 Category Heading
+1.3.4.1.2 Product Grid
+1.3.4.1.3 Egusi Soup Product Card
+1.3.4.1.4 Edikaikong Soup product Card 
+1.3.4.1.5 Ogbono Soup product Card
+1.3.4.1.6 Nsala Soup Prodcut Card
+
+1.3.4.7 Product Quantity and price Area.
+
+1.3.4.2 Rice Dishes Category
+1.3.4.2.1 Category Heading
+1.3.4.2.2 Product Grid
+1.3.4.2.3  Jollof Rice Product Card
+1.3.4.2.4 Coconut Rice Product Card
+1.3.4.2.5 Fried Rice Product Card
+1.3.4.2.6 Native Rice Product Card
+
+1.3.4.2.7 Product Quantity and Price Area
+
+ 
+
+1.3.4.3 Native Dishes Category
+1.3.4.3.1 Category Heading
+1.3.4.3.2 Product Grid
+1.3.4.3.3 Abacha Product Card
+1.3.4.3.4 Ukwa Product Card
+1.3.4.3.5 Porridge Yam Product Card
+1.3.4.3.6 Nkwobi Product Card
+
+1.3.4.3.7 Product Quantity and Price Area
+
+1.3.4.4 Extras Category
+1.3.4.4.1 Category Heading
+1.3.4.4.2 Product Grid
+1.3.4.4.3 Barbeque Fish Product Card
+1.3.4.4.4 Peppered Snail  Product Card
+1.3.4.4.5 Grilled Chicken Product Card
+1.3.4.4.6 Stuffed Plantain Product Card
+
+1.3.4.4.7 Product Quantity and Price Area
+
+1.3.5 Responsive Product Catalogue Layout
+
+1.4 Services Section
+
+1.4.1 Services Layout
+1.4.2 Services Container
+
+1.4.3 Section Heading
+1.4.3.1 Services Heading
+1.4.3.2 Services Description
+
+1.4.4 Services Grid
+Responsive Services Layout
+1.4.4.1 Outdoor Catering Card
+1.4.4.1.1 Outdoor Catering Card Tagline
+1.4.4.1.2 Outdoor Catering Card Description
+
+1.4.4.2 Indoor Catering Card
+1.4.4.2.1 Indoor Catering Card Tagline
+1.4.4.2.2 Indoor Catering Card Description
+
+1.4.4.3 Customizable Food Tray Card
+1.4.4.3.1 Customizable Food Tray Card Tagline
+1.4.4.3.2 Customizable Food Tray Card Description
+
+1.4.4.4 Corporate Catering Card
+1.4.4.4.1 Corporate Catering Card Tagline
+1.4.4.4.2 Corporate Catering Card Description
+
+1.4.4.5 Wedding Catering Card
+1.4.4.5.1 Wedding Catering Card Tagline
+1.4.4.5.2 Wedding Catering Card Description
+
+1.4.4.6 Bulk Food Orders Card
+1.4.4.6.1 Bulk Food Orders Card Tagline
+1.4.4.6.2 Bulk Food Orders Card Description
+
+
+1.4.5 Responsive Services Layout
+
+1.5 Customer Service Section
+
+1.5.1 Customer Service Layout
+1.5.2 Customer Service Container
+
+1.5.3 Section Header
+1.5.3.1 Customer Service Heading
+1.5.3.2 Customer Service Description
+
+1.5.4 Customer Service Cards Area
+
+1.5.4.1 Call Us Card
+1.5.4.1.1 Call Us Heading
+1.5.4.1.2 Phone Number Information
+1.5.4.1.3 Available Hours Information
+
+1.5.4.2 Live Chat / WhatsApp Card
+1.5.4.2.1 Live Chat Heading
+1.5.4.2.2 Live Chat Description
+1.5.4.2.3 WhatsApp Button
+
+1.5.4.3 Order Tracking Card
+1.5.4.3.1 Order Tracking Heading
+1.5.4.3.2 Order Tracking Description
+
+1.5.4.4 Frequently Asked Questions (FAQ) Card
+1.5.4.4.1 FAQ Heading
+1.5.4.4.2 Delivery Question
+1.5.4.4.3 Order Scheduling Question
+1.5.4.4.4 Catering Services Question
+1.5.4.4.5 Payment Methods Question
+
+1.5.5 Closing Message Area
+1.5.5.1 Closing Message Heading
+1.5.5.2 Closing Message Description
+
+1.5.6 Responsive Customer Service Layout
+
+1.6 Contact Section
+
+1.6.1 Contact Layout
+1.6.2 Contact Container
+
+1.6.3 Section Header
+1.6.3.1 Contact Heading
+1.6.3.2 Contact Description
+
+1.6.4 Contact Content Area
+
+1.6.4.1 Contact Information Card
+1.6.4.1.1 Contact Information Heading
+1.6.4.1.2 Address Information
+1.6.4.1.3 Email Information
+1.6.4.1.4 Phone Information
+1.6.4.1.5 Social Media Links
+1.6.4.1.5.1 Facebook Link
+1.6.4.1.5.2 Instagram Link
+1.6.4.1.5.3 Twitter/X Link
+1.6.4.1.5.4 WhatsApp Link
+
+1.6.4.2 Contact Form Card
+1.6.4.2.1 Contact Form Heading
+1.6.4.2.2 Full Name Field
+1.6.4.2.3 Address Field
+1.6.4.2.4 Feedback / Message Field
+1.6.4.2.5 Submit Button
+
+1.6.5 Responsive Contact Layout
+
+1.7 Footer Section
+
+1.7.1 Footer Layout
+1.7.2 Footer Container
+
+1.7.3 Brand Information
+1.7.3.1 Brand Name
+1.7.3.2 Copyright Notice
+
+1.7.4 Social Media Links
+1.7.4.1 Facebook Link
+1.7.4.2 Instagram Link
+1.7.4.3 X (Twitter) Link
+1.7.4.4 WhatsApp Link
+1.7.4.5 TikTok Link
+
+1.7.5 Contact Information
+1.7.5.1 Phone Number
+1.7.5.2 Email Address
+
+1.7.6 Responsive Footer Layout
+
+

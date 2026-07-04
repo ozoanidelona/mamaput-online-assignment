@@ -1,0 +1,1070 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamaput Online</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <!-- =========================================
+         NAVIGATION / MENU SECTION
+         ========================================= -->
+    <header
+        class="bg-gradient-to-r from-red-900 via-red-800 to-blue-900 shadow-lg"
+    >
+        <!-- Navigation Container -->
+        <div
+            class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+        >
+
+            <!-- =========================================
+                 LOGO SECTION (TOP LEFT)
+                 ========================================= -->
+            <div class="flex items-center gap-2">
+                <!-- Restaurant Icon -->
+                <div
+                    class="w-10 h-10 bg-yellow-400 rounded-full flex items-center justify-center font-bold text-red-900"
+                >
+                    M
+                </div>
+
+                <!-- Restaurant Name -->
+                <h1 class="text-white text-2xl font-bold">
+                    Mamaput Online
+                </h1>
+            </div>
+
+            <!-- =========================================
+                 MENU LINKS (CENTER)
+                 ========================================= -->
+            <nav>
+                <ul
+                    class="flex items-center gap-10 text-white font-medium"
+                >
+                    <li>
+                        <a
+                            href="#products"
+                            class="hover:text-yellow-300 transition duration-300"
+                        >
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#services"
+                            class="hover:text-yellow-300 transition duration-300"
+                        >
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#contact"
+                            class="hover:text-yellow-300 transition duration-300"
+                        >
+                            Contact Us
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- =========================================
+                 SEARCH BAR (TOP RIGHT)
+                 ========================================= -->
+            <div class="relative">
+                <input
+                    type="text"
+                    placeholder="Search meals..."
+                    class="w-64 px-4 py-2 rounded-lg border-none outline-none text-gray-700"
+                />
+
+                <!-- Search Icon -->
+                <button
+                    class="absolute right-3 top-2.5 text-gray-500"
+                >
+                    🔍
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    ```html
+<!-- =====================================================
+     HERO SECTION
+     Place this directly BELOW the navigation/menu section
+     ===================================================== -->
+<section
+    id="hero"
+    class="min-h-[30vh] w-full bg-gradient-to-r from-red-900 via-red-800 to-blue-900"
+>
+    <!-- Main Hero Container -->
+    <div
+        class="max-w-7xl mx-auto px-6 py-12 flex flex-col-reverse md:flex-row items-center justify-between gap-10"
+    >
+
+        <!-- =====================================================
+             LEFT CONTENT SECTION
+             Contains Headline, Tagline and CTA Button
+             ===================================================== -->
+        <div class="w-full md:w-1/2 text-center md:text-left">
+
+            <!-- Main Headline -->
+            <h1
+                class="text-4xl md:text-6xl font-extrabold text-white leading-tight"
+            >
+                MamaPut Online
+            </h1>
+
+            <!-- Tagline -->
+            <h2
+                class="mt-4 text-xl md:text-3xl font-bold text-yellow-300"
+            >
+                The taste is in the difference,
+                the difference is in the taste.
+            </h2>
+
+            <!-- Supporting Description -->
+            <p
+                class="mt-6 text-gray-200 text-lg leading-relaxed"
+            >
+                Enjoy freshly prepared Nigerian meals delivered
+                to your doorstep. From Jollof Rice and Pounded Yam
+                to Egusi Soup and Suya, we bring authentic flavours
+                that satisfy every hunger.
+            </p>
+
+            <!-- Call To Action Button -->
+            <div class="mt-8">
+                <a
+                    href="#products"
+                    class="inline-block bg-yellow-400 text-red-900 font-bold text-lg px-8 py-4 rounded-lg shadow-lg hover:scale-105 transition duration-300"
+                >
+                    Order Now
+                </a>
+            </div>
+
+        </div>
+
+        <!-- =====================================================
+             RIGHT IMAGE SECTION
+             Displays Featured Nigerian Dish
+             ===================================================== -->
+        <div class="w-full md:w-1/2 flex justify-center">
+
+            <!-- Food Image Container -->
+            <div
+                class="overflow-hidden rounded-2xl shadow-2xl w-full max-w-lg"
+            >
+
+                <!-- Replace image URL with your own optimized image -->
+                <img
+                    src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80"
+                    alt="Delicious Nigerian Dish"
+                    class="w-full h-[400px] object-cover"
+                />
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+```
+```html
+<!-- =====================================================
+     MAIN PRODUCTS SECTION
+     Place this BELOW the Hero Section
+     ===================================================== -->
+
+<section
+    id="products"
+    class="w-full bg-gray-100 py-12"
+>
+    <!-- Main Layout Container -->
+    <div class="max-w-7xl mx-auto px-6 flex flex-col lg:flex-row gap-8">
+
+        <!-- =====================================================
+             LEFT SIDEBAR PANEL
+             Quick Navigation to Food Categories
+             ===================================================== -->
+        <aside
+            class="lg:w-1/4 bg-gradient-to-b from-red-900 to-blue-900 text-white rounded-xl p-6 h-fit sticky top-24"
+        >
+
+            <h2 class="text-2xl font-bold mb-6">
+                Food Categories
+            </h2>
+
+            <nav>
+                <ul class="space-y-4">
+
+                    <li>
+                        <a
+                            href="#soups"
+                            class="block p-3 rounded-lg hover:bg-red-700 transition"
+                        >
+                            🍲 Soups
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#rice-dishes"
+                            class="block p-3 rounded-lg hover:bg-red-700 transition"
+                        >
+                            🍚 Rice Dishes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#native-dishes"
+                            class="block p-3 rounded-lg hover:bg-red-700 transition"
+                        >
+                            🌿 Native Dishes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#extras"
+                            class="block p-3 rounded-lg hover:bg-red-700 transition"
+                        >
+                            🍗 Extras
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- =====================================================
+             RIGHT PRODUCT DISPLAY SECTION
+             Contains 4 Rows and 4 Product Cards Per Row
+             ===================================================== -->
+        <div class="lg:w-3/4 space-y-12">
+
+            <!-- =====================================================
+                 ROW 1 : SOUPS
+                 ===================================================== -->
+            <section id="soups">
+
+                <h2
+                    class="text-3xl font-bold text-red-900 mb-6 border-b-4 border-red-900 inline-block"
+                >
+                    Soups
+                </h2>
+
+                <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+
+                    <!-- Egusi -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img
+                            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80"
+                            alt="Egusi Soup"
+                            class="w-full h-52 object-cover"
+                        >
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl">Egusi Soup</h3>
+                            <p>Quantity: 1 Bowl</p>
+                            <p class="font-bold text-red-900">₦4,500</p>
+                        </div>
+                    </div>
+
+                    <!-- Edikaikong -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img
+                            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80"
+                            alt="Edikaikong Soup"
+                            class="w-full h-52 object-cover"
+                        >
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl">Edikaikong</h3>
+                            <p>Quantity: 1 Bowl</p>
+                            <p class="font-bold text-red-900">₦5,000</p>
+                        </div>
+                    </div>
+
+                    <!-- Ogbono -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img
+                            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80"
+                            alt="Ogbono Soup"
+                            class="w-full h-52 object-cover"
+                        >
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl">Ogbono Soup</h3>
+                            <p>Quantity: 1 Bowl</p>
+                            <p class="font-bold text-red-900">₦4,000</p>
+                        </div>
+                    </div>
+
+                    <!-- Nsala -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img
+                            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80"
+                            alt="Nsala Soup"
+                            class="w-full h-52 object-cover"
+                        >
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl">Nsala Soup</h3>
+                            <p>Quantity: 1 Bowl</p>
+                            <p class="font-bold text-red-900">₦4,800</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- =====================================================
+                 ROW 2 : RICE DISHES
+                 ===================================================== -->
+            <section id="rice-dishes">
+
+                <h2
+                    class="text-3xl font-bold text-blue-900 mb-6 border-b-4 border-blue-900 inline-block"
+                >
+                    Rice Dishes
+                </h2>
+
+                <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" alt="Jollof Rice" class="w-full h-52 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl">Jollof Rice</h3>
+                            <p>Quantity: 1 Plate</p>
+                            <p class="font-bold text-red-900">₦3,500</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" alt="Coconut Rice" class="w-full h-52 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl">Coconut Rice</h3>
+                            <p>Quantity: 1 Plate</p>
+                            <p class="font-bold text-red-900">₦4,000</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" alt="Fried Rice" class="w-full h-52 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl">Fried Rice</h3>
+                            <p>Quantity: 1 Plate</p>
+                            <p class="font-bold text-red-900">₦3,800</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80" alt="Native Rice" class="w-full h-52 object-cover">
+                        <div class="p-4">
+                            <h3 class="font-bold text-xl">Native Rice</h3>
+                            <p>Quantity: 1 Plate</p>
+                            <p class="font-bold text-red-900">₦4,200</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- =====================================================
+                 ROW 3 : NATIVE DISHES
+                 ===================================================== -->
+            <section id="native-dishes">
+
+                <h2
+                    class="text-3xl font-bold text-red-900 mb-6 border-b-4 border-red-900 inline-block"
+                >
+                    Native Dishes
+                </h2>
+
+                <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+
+                    <div class="bg-white rounded-xl shadow-lg p-4">
+                        <h3 class="font-bold text-xl">Abacha</h3>
+                        <p>Quantity: 1 Plate</p>
+                        <p class="font-bold text-red-900">₦3,500</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-4">
+                        <h3 class="font-bold text-xl">Ukwa</h3>
+                        <p>Quantity: 1 Plate</p>
+                        <p class="font-bold text-red-900">₦4,000</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-4">
+                        <h3 class="font-bold text-xl">Porridge Yam</h3>
+                        <p>Quantity: 1 Plate</p>
+                        <p class="font-bold text-red-900">₦3,200</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-4">
+                        <h3 class="font-bold text-xl">Nkwobi</h3>
+                        <p>Quantity: 1 Plate</p>
+                        <p class="font-bold text-red-900">₦5,500</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- =====================================================
+                 ROW 4 : EXTRAS
+                 ===================================================== -->
+            <section id="extras">
+
+                <h2
+                    class="text-3xl font-bold text-blue-900 mb-6 border-b-4 border-blue-900 inline-block"
+                >
+                    Extras
+                </h2>
+
+                <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+
+                    <div class="bg-white rounded-xl shadow-lg p-4">
+                        <h3 class="font-bold text-xl">Barbeque Fish</h3>
+                        <p>Quantity: 1 Serving</p>
+                        <p class="font-bold text-red-900">₦7,500</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-4">
+                        <h3 class="font-bold text-xl">Peppered Snail</h3>
+                        <p>Quantity: 1 Serving</p>
+                        <p class="font-bold text-red-900">₦6,500</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-4">
+                        <h3 class="font-bold text-xl">Grilled Chicken</h3>
+                        <p>Quantity: 1 Portion</p>
+                        <p class="font-bold text-red-900">₦5,000</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-4">
+                        <h3 class="font-bold text-xl">Fried Plantain</h3>
+                        <p>Quantity: 1 Portion</p>
+                        <p class="font-bold text-red-900">₦1,500</p>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+
+    </div>
+</section>
+```
+```html id="mamaput-services-section"
+<!-- =====================================================
+     SERVICES SECTION
+     Place this DIRECTLY BELOW the PRODUCTS SECTION
+     This section showcases additional services offered
+     by Mamaput Online.
+     ===================================================== -->
+
+<section
+    id="services"
+    class="w-full py-16 bg-gradient-to-br from-red-50 via-white to-blue-50"
+>
+    <!-- =====================================================
+         SECTION CONTAINER
+         Centers content and controls width
+         ===================================================== -->
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- =====================================================
+             SECTION HEADING
+             ===================================================== -->
+        <div class="text-center mb-14">
+
+            <h2
+                class="text-4xl md:text-5xl font-extrabold text-red-900"
+            >
+                Our Catering Services
+            </h2>
+
+            <p
+                class="mt-4 text-lg text-gray-700 max-w-3xl mx-auto"
+            >
+                Beyond delicious meals, Mamaput Online provides
+                premium catering solutions for homes, events,
+                offices, weddings, birthdays, corporate functions
+                and special occasions.
+            </p>
+
+        </div>
+
+        <!-- =====================================================
+             SERVICES GRID
+             2 ROWS × 3 COLUMNS ON LARGE SCREENS
+             RESPONSIVE ON SMALLER DEVICES
+             ===================================================== -->
+        <div
+            class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8"
+        >
+
+            <!-- =====================================================
+                 SERVICE CARD 1
+                 OUTDOOR CATERING
+                 ===================================================== -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300"
+            >
+
+                <img
+                    src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80"
+                    alt="Outdoor Catering Service"
+                    class="w-full h-64 object-cover"
+                >
+
+                <div class="p-6">
+
+                    <h3
+                        class="text-2xl font-bold text-red-900"
+                    >
+                        Outdoor Catering
+                    </h3>
+
+                    <p
+                        class="mt-3 text-gray-600"
+                    >
+                        Professional catering services for weddings,
+                        birthdays, festivals, conferences and
+                        outdoor celebrations.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================================
+                 SERVICE CARD 2
+                 INDOOR / HOUSE CATERING
+                 ===================================================== -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300"
+            >
+
+                <img
+                    src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=80"
+                    alt="Indoor Catering Service"
+                    class="w-full h-64 object-cover"
+                >
+
+                <div class="p-6">
+
+                    <h3
+                        class="text-2xl font-bold text-blue-900"
+                    >
+                        Indoor / House Catering
+                    </h3>
+
+                    <p
+                        class="mt-3 text-gray-600"
+                    >
+                        Hosting family gatherings or house parties?
+                        We provide delicious meals and exceptional
+                        service right in your home.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================================
+                 SERVICE CARD 3
+                 CUSTOMIZABLE FOOD TRAYS
+                 ===================================================== -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300"
+            >
+
+                <img
+                    src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"
+                    alt="Customizable Food Trays"
+                    class="w-full h-64 object-cover"
+                >
+
+                <div class="p-6">
+
+                    <h3
+                        class="text-2xl font-bold text-red-900"
+                    >
+                        Customizable Food Trays
+                    </h3>
+
+                    <p
+                        class="mt-3 text-gray-600"
+                    >
+                        Create personalized food trays featuring
+                        your favourite Nigerian dishes for special
+                        events and celebrations.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================================
+                 SERVICE CARD 4
+                 CORPORATE EVENTS
+                 ===================================================== -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300"
+            >
+
+                <img
+                    src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80"
+                    alt="Corporate Catering"
+                    class="w-full h-64 object-cover"
+                >
+
+                <div class="p-6">
+
+                    <h3
+                        class="text-2xl font-bold text-blue-900"
+                    >
+                        Corporate Catering
+                    </h3>
+
+                    <p
+                        class="mt-3 text-gray-600"
+                    >
+                        Reliable catering solutions for meetings,
+                        seminars, office events and corporate
+                        gatherings.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================================
+                 SERVICE CARD 5
+                 WEDDING CATERING
+                 ===================================================== -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300"
+            >
+
+                <img
+                    src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=80"
+                    alt="Wedding Catering"
+                    class="w-full h-64 object-cover"
+                >
+
+                <div class="p-6">
+
+                    <h3
+                        class="text-2xl font-bold text-red-900"
+                    >
+                        Wedding Catering
+                    </h3>
+
+                    <p
+                        class="mt-3 text-gray-600"
+                    >
+                        Full-service catering for traditional and
+                        white weddings with customizable menus.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================================
+                 SERVICE CARD 6
+                 BULK FOOD ORDERS
+                 ===================================================== -->
+            <div
+                class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300"
+            >
+
+                <img
+                    src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80"
+                    alt="Bulk Food Orders"
+                    class="w-full h-64 object-cover"
+                >
+
+                <div class="p-6">
+
+                    <h3
+                        class="text-2xl font-bold text-blue-900"
+                    >
+                        Bulk Food Orders
+                    </h3>
+
+                    <p
+                        class="mt-3 text-gray-600"
+                    >
+                        Order meals in large quantities for schools,
+                        organizations, offices and special events.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+```
+```html
+<!-- =====================================================
+     CONTACT SECTION
+     Place this DIRECTLY BELOW the SERVICES SECTION
+     ===================================================== -->
+
+<section
+    id="contact"
+    class="w-full py-20 bg-gradient-to-br from-red-900 via-red-800 to-blue-900"
+>
+    <!-- =====================================================
+         MAIN CONTAINER
+         ===================================================== -->
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- =====================================================
+             SECTION HEADER
+             ===================================================== -->
+        <div class="text-center mb-14">
+
+            <h2
+                class="text-4xl md:text-5xl font-extrabold text-white"
+            >
+                How To Get In Touch
+            </h2>
+
+            <p
+                class="mt-6 max-w-3xl mx-auto text-lg text-gray-200"
+            >
+                At Mamaput Online, customer satisfaction is our
+                priority. We are always available to respond to
+                inquiries, process food orders, handle catering
+                bookings, and receive your valuable feedback.
+                Whether you need a quick meal delivery or catering
+                for a special event, our team is ready to assist.
+            </p>
+
+        </div>
+
+        <!-- =====================================================
+             CONTACT CONTENT
+             LEFT = CONTACT DETAILS
+             RIGHT = CONTACT FORM
+             ===================================================== -->
+        <div
+            class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start"
+        >
+
+            <!-- =====================================================
+                 LEFT SIDE
+                 CONTACT INFORMATION
+                 ===================================================== -->
+            <div
+                class="bg-white rounded-2xl p-8 shadow-2xl"
+            >
+
+                <h3
+                    class="text-3xl font-bold text-red-900 mb-8"
+                >
+                    Contact Information
+                </h3>
+
+                <!-- Address -->
+                <div class="mb-6">
+                    <h4 class="font-bold text-lg text-blue-900">
+                        Address
+                    </h4>
+
+                    <p class="text-gray-700">
+                        25 Admiralty Way,
+                        Lekki Phase 1,
+                        Lagos, Nigeria
+                    </p>
+                </div>
+
+                <!-- Email -->
+                <div class="mb-6">
+                    <h4 class="font-bold text-lg text-blue-900">
+                        Email
+                    </h4>
+
+                    <p class="text-gray-700">
+                        info@mamaputonline.com
+                    </p>
+                </div>
+
+                <!-- Phone -->
+                <div class="mb-6">
+                    <h4 class="font-bold text-lg text-blue-900">
+                        Phone Number
+                    </h4>
+
+                    <p class="text-gray-700">
+                        +234 800 123 4567
+                    </p>
+                </div>
+
+                <!-- =====================================================
+                     SOCIAL MEDIA ICONS
+                     Replace links with actual accounts
+                     ===================================================== -->
+                <div>
+
+                    <h4
+                        class="font-bold text-lg text-blue-900 mb-4"
+                    >
+                        Follow Us
+                    </h4>
+
+                    <div class="flex gap-5 text-3xl">
+
+                        <!-- Facebook -->
+                        <a
+                            href="#"
+                            class="hover:scale-110 transition"
+                        >
+                            📘
+                        </a>
+
+                        <!-- Instagram -->
+                        <a
+                            href="#"
+                            class="hover:scale-110 transition"
+                        >
+                            📸
+                        </a>
+
+                        <!-- Twitter/X -->
+                        <a
+                            href="#"
+                            class="hover:scale-110 transition"
+                        >
+                            🐦
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a
+                            href="#"
+                            class="hover:scale-110 transition"
+                        >
+                            💬
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================================
+                 RIGHT SIDE
+                 CONTACT FORM
+                 ===================================================== -->
+            <div
+                class="bg-white rounded-2xl p-8 shadow-2xl"
+            >
+
+                <h3
+                    class="text-3xl font-bold text-red-900 mb-8"
+                >
+                    Send Us A Message
+                </h3>
+
+                <form
+                    action="#"
+                    method="POST"
+                    class="space-y-6"
+                >
+
+                    <!-- Name Field -->
+                    <div>
+                        <label
+                            class="block text-gray-700 font-semibold mb-2"
+                        >
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            placeholder="Enter your full name"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-700"
+                        >
+                    </div>
+
+                    <!-- Address Field -->
+                    <div>
+                        <label
+                            class="block text-gray-700 font-semibold mb-2"
+                        >
+                            Address
+                        </label>
+
+                        <input
+                            type="text"
+                            placeholder="Enter your address"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-700"
+                        >
+                    </div>
+
+                    <!-- Feedback Field -->
+                    <div>
+                        <label
+                            class="block text-gray-700 font-semibold mb-2"
+                        >
+                            Feedback / Message
+                        </label>
+
+                        <textarea
+                            rows="5"
+                            placeholder="Tell us what you need or leave your feedback..."
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-red-700"
+                        ></textarea>
+                    </div>
+
+                    <!-- =====================================================
+                         CALL TO ACTION BUTTON
+                         ===================================================== -->
+                    <button
+                        type="submit"
+                        class="w-full bg-gradient-to-r from-red-900 to-blue-900 text-white font-bold py-4 rounded-lg hover:opacity-90 transition duration-300"
+                    >
+                        Order Online
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+```
+```html id="mamaput-footer-section"
+<!-- =====================================================
+     FOOTER SECTION
+     Place this at the VERY BOTTOM of the page
+     ===================================================== -->
+
+<footer
+    class="sticky bottom-0 z-40 bg-gradient-to-r from-red-900 via-red-800 to-blue-900 text-white shadow-2xl"
+>
+    <!-- =====================================================
+         FOOTER CONTAINER
+         Controls Width and Alignment
+         ===================================================== -->
+    <div
+        class="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row items-center justify-between gap-4"
+    >
+
+        <!-- =====================================================
+             COPYRIGHT SECTION
+             ===================================================== -->
+        <div class="text-center md:text-left">
+
+            <h3 class="font-bold text-lg">
+                Mamaput Online
+            </h3>
+
+            <p class="text-sm text-gray-300">
+                © 2026 Mamaput Online. All Rights Reserved.
+            </p>
+
+        </div>
+
+        <!-- =====================================================
+             SOCIAL MEDIA ICONS
+             Replace # with actual social media links
+             ===================================================== -->
+        <div
+            class="flex items-center gap-6 text-2xl"
+        >
+
+            <!-- Facebook -->
+            <a
+                href="#"
+                target="_blank"
+                aria-label="Facebook"
+                class="hover:text-yellow-300 hover:scale-110 transition duration-300"
+            >
+                📘
+            </a>
+
+            <!-- Instagram -->
+            <a
+                href="#"
+                target="_blank"
+                aria-label="Instagram"
+                class="hover:text-yellow-300 hover:scale-110 transition duration-300"
+            >
+                📸
+            </a>
+
+            <!-- X (Twitter) -->
+            <a
+                href="#"
+                target="_blank"
+                aria-label="X"
+                class="hover:text-yellow-300 hover:scale-110 transition duration-300"
+            >
+                ✖️
+            </a>
+
+            <!-- WhatsApp -->
+            <a
+                href="#"
+                target="_blank"
+                aria-label="WhatsApp"
+                class="hover:text-yellow-300 hover:scale-110 transition duration-300"
+            >
+                💬
+            </a>
+
+            <!-- TikTok -->
+            <a
+                href="#"
+                target="_blank"
+                aria-label="TikTok"
+                class="hover:text-yellow-300 hover:scale-110 transition duration-300"
+            >
+                🎵
+            </a>
+
+        </div>
+
+        <!-- =====================================================
+             QUICK CONTACT INFO
+             ===================================================== -->
+        <div
+            class="text-center md:text-right text-sm text-gray-300"
+        >
+
+            <p>
+                📞 +234 800 123 4567
+            </p>
+
+            <p>
+                ✉ info@mamaputonline.com
+            </p>
+
+        </div>
+
+    </div>
+</footer>
+```
+
+
+</body>
+</html>
+```
